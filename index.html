@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Response to Music - 数据到音乐转换器</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎵 API Response to Music</h1>
+            <p class="subtitle">将数据转化为音乐，可视化系统状态</p>
+        </header>
+
+        <main>
+            <div class="visualization-section">
+                <canvas id="dataChart"></canvas>
+            </div>
+
+            <div class="music-section">
+                <div class="music-info">
+                    <h2>音乐控制</h2>
+                    <p class="status">点击下方按钮开始</p>
+                </div>
+                <div class="music-controls">
+                    <button id="startBtn" class="btn btn-primary">▶ 开始</button>
+                    <button id="stopBtn" class="btn btn-secondary">⏹ 停止</button>
+                    <button id="exportBtn" class="btn btn-success">💾 导出音频</button>
+                </div>
+            </div>
+
+            <div class="controls-section">
+                <h2>控制面板</h2>
+                <div class="control-group">
+                    <label for="volumeControl">
+                        <span>🔊 音量</span>
+                        <span id="volumeValue">50%</span>
+                    </label>
+                    <input type="range" id="volumeControl" min="0" max="100" value="50">
+                </div>
+                <div class="control-group">
+                    <label for="tempoControl">
+                        <span>⚡ 速度</span>
+                        <span id="tempoValue">120 BPM</span>
+                    </label>
+                    <input type="range" id="tempoControl" min="60" max="240" value="120">
+                </div>
+                <div class="control-group">
+                    <label for="scaleSelect">
+                        <span>🎹 音阶</span>
+                        <span id="scaleValue">C Major</span>
+                    </label>
+                    <select id="scaleSelect">
+                        <option value="major">C Major (大调)</option>
+                        <option value="minor">A Minor (小调)</option>
+                        <option value="pentatonic_major">C Major Pentatonic (五声大调)</option>
+                        <option value="pentatonic_minor">A Minor Pentatonic (五声小调)</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label for="waveformSelect">
+                        <span>🎵 音色</span>
+                        <span id="waveformValue">Sine</span>
+                    </label>
+                    <select id="waveformSelect">
+                        <option value="sine">Sine (正弦波)</option>
+                        <option value="triangle">Triangle (三角波)</option>
+                        <option value="square">Square (方波)</option>
+                        <option value="sawtooth">Sawtooth (锯齿波)</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label>
+                        <span>🎹 和弦</span>
+                        <input type="checkbox" id="chordToggle" checked>
+                    </label>
+                </div>
+            </div>
+
+            <div class="data-source-section">
+                <h2>数据源</h2>
+                <div class="source-controls">
+                    <button id="mockSourceBtn" class="btn btn-active">模拟数据</button>
+                    <button id="apiSourceBtn" class="btn">真实 API</button>
+                </div>
+                <div id="apiSettings" class="api-settings" style="display: none;">
+                    <p>输入 API 端点 URL（例如：https://api.openweathermap.org/data/2.5/weather?q=London&appid=YOUR_API_KEY）</p>
+                    <input type="text" id="apiUrl" placeholder="https://api.openweathermap.org/data/2.5/weather?q=London&appid=YOUR_API_KEY">
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>API Response to Music - 数据可视化与创意编程项目</p>
+        </footer>
+    </div>
+
+    <!-- 引入外部库 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3.0.1/dist/chartjs-plugin-annotation.min.js"></script>
+
+    <!-- 数据解析模块 -->
+    <script src="dataParser.js"></script>
+
+    <!-- 音乐映射模块 -->
+    <script src="musicMapper.js"></script>
+
+    <!-- 主入口文件 -->
+    <script src="main.js"></script>
+</body>
+</html>

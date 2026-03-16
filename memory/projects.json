@@ -1,0 +1,34 @@
+{
+  "projects": [
+    {
+      "name": "Log Poet",
+      "project": "Log Poet",
+      "type": "other",
+      "summary": "将系统错误消息转化为诗歌，探索技术文本的诗意",
+      "success": true,
+      "lines": 3054,
+      "date": "2026-03-07",
+      "round_dir": "C:\\Users\\intel\\Desktop\\Auto\\XUNHUAN\\projects\\round_001_20260307_010958",
+      "round_i": 1
+    },
+    {
+      "name": "Git Emotion Analyzer",
+      "project": "Git Emotion Analyzer",
+      "type": "web",
+      "summary": "通过分析 GitHub 仓库的 commit 历史来推测开发者的情绪状态",
+      "success": true,
+      "lines": 3934,
+      "date": "2026-03-07",
+      "round_dir": "C:\\Users\\intel\\Desktop\\Auto\\XUNHUAN\\projects\\round_002_20260307_022605",
+      "round_i": 2,
+      "innovation": null,
+      "usefulness": null,
+      "complexity": null,
+      "completeness": null,
+      "reusability": null,
+      "unexpectedness": null,
+      "overall": 6.8,
+      "score": 6.8
+    }
+  ]
+}

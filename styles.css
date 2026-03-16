@@ -1,0 +1,406 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* 头部样式 */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    background: linear-gradient(90deg, #00d4ff, #7b2cbf);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.subtitle {
+    font-size: 1.1em;
+    color: #a0a0a0;
+}
+
+/* 主内容区域 */
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+/* 可视化区域 */
+.visualization-section {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 20px;
+    min-height: 400px;
+}
+
+.visualization-section h2 {
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+#dataChart {
+    width: 100%;
+    height: 350px;
+}
+
+/* 音乐区域 */
+.music-section {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.music-info h2 {
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+.status {
+    font-size: 1.2em;
+    color: #00d4ff;
+    margin-bottom: 20px;
+}
+
+.music-controls {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* 按钮样式 */
+.btn {
+    padding: 12px 30px;
+    font-size: 1em;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, #00d4ff, #0099cc);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(90deg, #00a8cc, #007799);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 212, 255, 0.3);
+}
+
+.btn-secondary {
+    background: linear-gradient(90deg, #ff6b6b, #ee5a5a);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: linear-gradient(90deg, #ee5a5a, #cc4444);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 107, 107, 0.3);
+}
+
+.btn-success {
+    background: linear-gradient(90deg, #51cf66, #40c057);
+    color: white;
+}
+
+.btn-success:hover {
+    background: linear-gradient(90deg, #40c057, #2b8a3e);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(81, 207, 102, 0.3);
+}
+
+.btn-active {
+    background: linear-gradient(90deg, #7b2cbf, #5a189a);
+    color: white;
+    box-shadow: 0 0 20px rgba(123, 44, 191, 0.5);
+}
+
+/* 控制面板区域 */
+.controls-section {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.controls-section h2 {
+    margin-bottom: 20px;
+    font-size: 1.5em;
+}
+
+.control-group {
+    margin-bottom: 20px;
+}
+
+.control-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+.control-group label span:first-child {
+    margin-right: 10px;
+}
+
+.control-group label span:last-child {
+    color: #00d4ff;
+    font-weight: 600;
+}
+
+.control-group input[type="range"] {
+    width: 100%;
+    height: 8px;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #00d4ff, #7b2cbf);
+    outline: none;
+    -webkit-appearance: none;
+}
+
+.control-group input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: white;
+    cursor: pointer;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.control-group select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid #00d4ff;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.control-group select option {
+    background: #1a1a2e;
+    color: white;
+}
+
+/* 数据源区域 */
+.data-source-section {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.data-source-section h2 {
+    margin-bottom: 20px;
+    font-size: 1.5em;
+}
+
+.source-controls {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.api-settings {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.api-settings input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid #00d4ff;
+    color: white;
+    font-size: 1em;
+}
+
+.api-settings input[type="text"]::placeholder {
+    color: #a0a0a0;
+}
+
+/* 页脚 */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #a0a0a0;
+    font-size: 0.9em;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 2em;
+    }
+
+    .music-controls {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 15px;
+        font-size: 1.1em;
+    }
+
+    .source-controls {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .control-group {
+        margin-bottom: 15px;
+    }
+
+    .control-group label {
+        font-size: 0.95em;
+    }
+
+    .control-group input[type="range"] {
+        height: 10px;
+    }
+
+    .control-group input[type="range"]::-webkit-slider-thumb {
+        width: 24px;
+        height: 24px;
+    }
+
+    .data-source-section {
+        margin-bottom: 30px;
+    }
+
+    .api-settings {
+        padding: 12px;
+    }
+
+    .api-settings input[type="text"] {
+        font-size: 0.9em;
+    }
+
+    #dataChart {
+        height: 300px;
+    }
+
+    .visualization-section h2 {
+        font-size: 1.2em;
+    }
+
+    .controls-section h2,
+    .data-source-section h2 {
+        font-size: 1.2em;
+    }
+}
+
+/* 超小屏幕优化 */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.6em;
+    }
+
+    .subtitle {
+        font-size: 0.9em;
+    }
+
+    .btn {
+        padding: 12px 20px;
+    }
+
+    .control-group {
+        margin-bottom: 12px;
+    }
+
+    .api-settings {
+        padding: 10px;
+    }
+}
+
+/* 平板优化 */
+@media (min-width: 769px) and (max-width: 1024px) {
+    main {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .visualization-section,
+    .music-section {
+        min-height: 350px;
+    }
+
+    #dataChart {
+        height: 300px;
+    }
+}
+
+/* 动画效果 */
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.status.playing {
+    animation: pulse 1s infinite;
+    color: #51cf66;
+}
+
+.status.stopped {
+    color: #ff6b6b;
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #00d4ff, #7b2cbf);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #00a8cc, #5a189a);
+}
